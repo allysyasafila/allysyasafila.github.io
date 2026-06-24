@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nur Allysya Safila | E-Portfolio</title>
+<style>
+:root{
+    --primary:#2e7d32;
+    --secondary:#4caf50;
+    --light:#f4fff5;
+    --dark:#1b4332;
+    --white:#ffffff;
+    --gray:#666;
+    --shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+html{
+scroll-behavior:smooth;
+}
+body{
+font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+line-height:1.6;
+background:#f8faf8;
+color:#333;
+}
+nav{
+position:sticky;
+top:0;
+z-index:1000;
+background:var(--primary);
+box-shadow:var(--shadow);
+}
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+}
+.logo{
+color:white;
+font-weight:bold;
+font-size:1.2rem;
+}
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+nav a:hover
+header{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+header p{
+max-width:800px;
+margin:auto;
+}
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+.section-title{
+text-align:center;
+color:var(--dark);
+margin-bottom:40px;
+font-size:2rem;
+}
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.info-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:var(--shadow);
+}
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+}
+.card-content{
+padding:20px;
+}
+.card h3{
+color:var(--primary);
+margin-bottom:10px;
+}
+iframe{
+width:100%;
+height:220px;
+border:none;
+}
+.reflection{
+margin-top:15px;
+background:var(--light);
+padding:15px;
+border-left:4px solid var(--primary);
+border-radius:8px;
+}
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:var(--primary);
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:0.3s;
+}
+.btn:hover{
+background:var(--dark);
+}
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+}
+.skill{
+background:var(--secondary);
+color:white;
+padding:12px 20px;
+border-radius:30px;
+font-weight:600;
+}
+.resource-box{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:var(--shadow);
+}
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:25px;
+}
+@media(max-width:768px){
+.nav-container{
+flex-direction:column;
+gap:10px;
+}
+nav ul{    flex-wrap:wrap;    justify-content:center;}header h1{    font-size:2rem;}.card-grid{    grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo">E-Portfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#labs">Labs</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#reflection">Reflection</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resources">Resources</a></li>
+        </ul>
+    </div>
+</nav>
+<header id="home">
+    <h1>Nur Allysya Safila</h1>
+    <p>Software Engineering E-Portfolio</p>
+</header>
+<section class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <h3>Student Information</h3>
+            <p><strong>Name:</strong> Nur Allysya Safila binti Mohd Sapian</p>
+            <p><strong>Matric No:</strong> A212482</p>
+            <p><strong>Programme:</strong> Software Engineering</p>
+            <p><strong>Instructor:</strong> Dr Nazatul Aini</p>
+        </div>
+    <div class="info-card">        <h3>Introduction</h3>        <p>Welcome to my E-Portfolio. This portfolio showcases my laboratory activities, projects, reflections, and learning journey throughout the course. It highlights the skills and knowledge I gained while developing Android applications using modern technologies.</p>    </div>    <div class="info-card">        <h3>SDG Alignment</h3>        <p><strong>SDG 3: Good Health and Well-Being</strong></p>        <p>The myNadi application supports health awareness by enabling users to book health check-ups and monitor their daily health status. I believe technology can help people maintain healthier lifestyles and improve access to health-related services.</p>    </div></div>
+</section>
+<section id="labs" class="container">
+    <h2 class="section-title">Laboratory Activities</h2>
+<div class="card-grid">    <article class="card">        <iframe src="" title="Lab 1 UI Video"></iframe>        <div class="card-content">            <h3>Lab 1 – User Interface (UI)</h3>            <p>Designed and organized user interface components to create an intuitive application layout.</p>            <div class="reflection">                Through this lab, I learned the importance of designing a clear and user-friendly interface. I gained experience in arranging UI components effectively to improve usability and create a better user experience. The activity helped me understand how good interface design can make an application easier to use.            </div>        </div>    </article>    <article class="card">        <iframe src="https://www.youtube.com/embed/95yL_RCap5c" title="Lab 2 Interaction Video"></iframe>        <div class="card-content">            <h3>Lab 2 – Interaction</h3>            <p>Implemented user interactions and event handling for responsive application behavior.</p>            <div class="reflection">                This lab helped me understand how users interact with different components in an application. I learned how to implement event handling and interactive features that respond to user actions. As a result, I gained a better understanding of creating engaging and responsive applications.            </div>        </div>    </article>    <article class="card">        <iframe src="https://www.youtube.com/embed/CbuxF3sOhGc" title="Lab 3 Material Design Video"></iframe>        <div class="card-content">            <h3>Lab 3 – Material Design</h3>            <p>Applied Material Design principles to create modern Android interfaces.</p>            <div class="reflection">                Through this lab, I learned how Material Design principles can improve the consistency and appearance of an application. I explored various Material Design components and applied them to create a modern and visually appealing interface. This experience enhanced my understanding of Android design standards.            </div>        </div>    </article>    <article class="card">        <iframe src="https://www.youtube.com/embed/dKUe7BYo8XU" title="Lab 4 Navigation Video"></iframe>        <div class="card-content">            <h3>Lab 4 – Navigation</h3>            <p>Implemented navigation flow and screen transitions within an Android application.</p>            <div class="reflection">                This lab provided practical experience in implementing navigation between different screens within an application. I learned how to organize app flow effectively to ensure users can move smoothly between features. The activity improved my understanding of creating a structured and user-friendly application.            </div>        </div>    </article>    <article class="card">        <iframe src="https://www.youtube.com/embed/5fpM2aq0qqw" title="Lab 5 Room Database Video"></iframe>        <div class="card-content">            <h3>Lab 5 – Room Database</h3>            <p>Implemented local data storage using Room Database for Android applications.</p>            <div class="reflection">                In this lab, I learned how to use the Room database to store and manage local application data efficiently. I gained hands-on experience with database operations such as inserting, updating, and retrieving data. This lab strengthened my understanding of data persistence in Android applications.            </div>        </div>    </article></div>
+</section>
+<section id="projects" class="container">
+    <h2 class="section-title">Projects</h2>
+<div class="card-grid">    <article class="card">        <iframe src="https://www.youtube.com/embed/5fpM2aq0qqw" title="Project 1 Video"></iframe>        <div class="card-content">            <h3>Project 1 – myNadi</h3>            <p><strong>Problem Statement:</strong> The screen to show the route is not working.</p>            <div class="reflection">                During this project, I learned the importance of properly configuring navigation components to ensure smooth screen transitions. Although the route screen was not functioning as expected, the debugging process helped me understand how navigation, activities, and user flow work in Android applications. This experience improved my problem-solving skills and technical knowledge in mobile app development.            </div>            <a class="btn" href="https://github.com/allysyasafila/A212482_NurAllysyaSafila_DrNazatulAini_Project1" target="_blank" rel="noopener">View on GitHub</a>        </div>    </article>    <article class="card">        <iframe src="" title="Project 2 Video"></iframe>        <div class="card-content">            <h3>Project 2 – myNadi</h3>            <p><strong>Problem Statement:</strong> Can't save data in my device.</p>            <div class="reflection">                Through this project, I learned how to implement the Room Database for local data storage in Android applications. I gained experience in performing database operations such as inserting, retrieving, updating, and deleting records. This project improved my understanding of data persistence and how to manage application data efficiently.            </div>            <a class="btn" href="https://github.com/allysyasafila/A212482_NurAllysyaSafila_DrNazatulAini_Project2" target="_blank" rel="noopener">View on GitHub</a>        </div>    </article></div>
+</section>
+<section id="reflection" class="container">
+    <h2 class="section-title">Reflection & Learning Journey</h2>
+<div class="info-card">    <p>        Throughout this course, I learned that AI tools can be very helpful in accelerating development and solving technical problems. However, I also realized the importance of reviewing and understanding the generated code instead of using it directly. By revising and studying the code after using AI assistance, I improved my programming knowledge and became more confident in developing Android applications independently.    </p></div>
+</section>
+<section id="skills" class="container">
+    <h2 class="section-title">Skills & Tech Stack</h2>
+<div class="skills">    <div class="skill">Kotlin</div>    <div class="skill">Jetpack Compose</div>    <div class="skill">Room Database</div>    <div class="skill">Retrofit</div>    <div class="skill">Firebase Firestore</div></div>
+</section>
+<section id="resources" class="container">
+    <h2 class="section-title">Resources</h2>
+<div class="resource-box">    <h3>Learning Resource</h3>    <p>ChatGPT</p></div>
+</section>
+<footer>
+    <p>Nur Allysya Safila binti Mohd Sapian | Matric No: A212482 | 2026</p>
+</footer>
+</body>
+</html>
